@@ -63,61 +63,6 @@ Cellular senescence and aging-related liver disease, from bulk and single-cell R
 
 <sub>\* Corresponding author</sub>
 
-<details>
-<summary><b>🎓 Education</b></summary>
-<br>
-
-**M.E. in Computer Science and Artificial Intelligence** &nbsp;<sub>Mar 2024 – Aug 2026</sub><br>
-Dongguk University · PRISM Lab · AI in Healthcare and Medicine<br>
-<sub>Thesis: <i>Graph Substructure-Based Junction Tree Modeling for Drug ADMET Prediction</i></sub>
-
-**B.E. in Industrial &amp; Management Engineering** &nbsp;<sub>Mar 2023 – Feb 2024</sub><br>
-Induk University · Convergence Minor in Deep Learning · graduated with honors
-
-**A.E. in Industrial &amp; Management Engineering** &nbsp;<sub>Mar 2020 – Feb 2023</sub><br>
-Induk University · valedictorian
-
-</details>
-
-<details>
-<summary><b>🎤 Presentations</b></summary>
-<br>
-
-**Cross-attentive Integration of Atom-level and Junction-tree Representations for Molecular Property Prediction**<br>
-<sub>Poster · BIOINFO/GIW ISCB-Asia 2026 · Nov 2026</sub>
-
-**Structure-Constrained Bidirectional Cross-Attention for Self-Supervised Molecular Representation Learning**<br>
-<sub>Poster · KCC 2026, KIISE · Jun 2026</sub>
-
-**Weighted Junction-Tree Nodes for Enhanced Interpretability in ADMET Tasks**<br>
-<sub>Poster · BIOINFO 2025, KSBI · Oct 2025</sub>
-
-</details>
-
-<details>
-<summary><b>🧾 Patents &amp; software registrations</b></summary>
-<br>
-
-**An Embedding Method via Multi-view Graph Integration of Molecular Structures**<br>
-<sub>Software registration, Korea Copyright Commission · C-2025-040207 · Oct 2025</sub>
-
-**System and Method for Predicting Olfactory Characteristics of Odor Mixture Data**<br>
-<sub>Korean patent application (pending) · 10-2025-0003146 · Jan 2025</sub>
-
-**Deep Learning Model for Similarity Prediction of Graph-based Mixtures**<br>
-<sub>Software registration, Korea Copyright Commission · C-2024-042597 · Nov 2024</sub>
-
-</details>
-
-<details>
-<summary><b>🏅 Honors</b></summary>
-<br>
-
-**Highest Academic Achievement Award** &nbsp;<sub>2023 · Induk University</sub><br>
-**Merit-based Academic Scholarship, every semester** &nbsp;<sub>2020–2023 · Induk University</sub>
-
-</details>
-
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## 🛠️ Tools
