@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="190" viewBox="0 0 600 190" role="img" aria-label="Aging-related MASLD">
+<rect x="1" y="1" width="598" height="188" rx="12" fill="#14181A" stroke="#363E38" stroke-width="1.5"/>
+<rect x="1" y="24" width="4" height="40" rx="2" fill="#79C9A2"/>
+<text x="28" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="0.6" fill="#79C9A2" font-weight="600">TRANSCRIPTOMICS</text>
+<text x="28" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ECEFE8">Aging-related MASLD</text>
+<text x="28" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#C3CBC3">Public liver transcriptomes curated into one database,</text>
+<text x="28" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#C3CBC3">and what they say about aging.</text>
+<line x1="28" y1="148" x2="572" y2="148" stroke="#363E38" stroke-width="1"/>
+<text x="28" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9BA59B">NRF-funded project</text>
+<text x="572" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" text-anchor="end" fill="#79C9A2">Project page ›</text>
+</svg>
