@@ -20,19 +20,15 @@ data — so far, transcriptomes of cellular senescence and the aging liver.
 
 ## 💻 Research
 
-<p><img src="assets/icons/representation.svg" width="68" align="left" alt=""><b>01 &nbsp;Molecular representation learning</b><br>
-Multi-view molecular graphs, self-supervised pretraining and structure-constrained attention, so that a model can point at the substructure behind each prediction.</p>
+<p><img src="assets/icons/representation.svg" width="68" align="left" alt=""><b>01 &nbsp;Interpretable molecular property prediction</b><br>
+Multi-view molecular graphs, self-supervised pretraining and structure-constrained attention, so that a model can point at the substructure behind each prediction — evaluated on MoleculeNet property and toxicity endpoints and on MoleculeACE activity cliffs.</p>
 <br clear="left">
 
-<p><img src="assets/icons/property.svg" width="68" align="left" alt=""><b>02 &nbsp;Molecular property prediction</b><br>
-Property and toxicity endpoints on MoleculeNet, and activity cliffs on MoleculeACE, where a small structural change produces a large change in potency.</p>
-<br clear="left">
-
-<p><img src="assets/icons/repurposing.svg" width="68" align="left" alt=""><b>03 &nbsp;Drug repurposing</b><br>
+<p><img src="assets/icons/repurposing.svg" width="68" align="left" alt=""><b>02 &nbsp;Drug repurposing</b><br>
 Biomedical knowledge graphs for drug repurposing, with published knowledge-graph models compared under one protocol on PrimeKG.</p>
 <br clear="left">
 
-<p><img src="assets/icons/omics.svg" width="68" align="left" alt=""><b>04 &nbsp;Omics data analysis</b><br>
+<p><img src="assets/icons/omics.svg" width="68" align="left" alt=""><b>03 &nbsp;Omics data analysis</b><br>
 Bulk and single-cell RNA-seq: differential expression, gene-set scoring and integration of public datasets, applied so far to cellular senescence and aging-related liver disease.</p>
 <br clear="left">
 
