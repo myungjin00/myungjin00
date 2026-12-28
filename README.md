@@ -19,36 +19,41 @@ transcriptomes of cellular senescence and the aging liver.
 
 ## 🧪 Research
 
-⚛️ &nbsp;**01 &nbsp;Molecular representation learning**<br>
-How should a molecule be represented so that a model can point at the substructure behind its prediction?
-Multi-view molecular graphs, self-supervised pretraining and structure-constrained attention.
+<p><img src="assets/icons/representation.svg" width="68" align="left" alt=""><b>01 &nbsp;Molecular representation learning</b><br>
+Multi-view molecular graphs, self-supervised pretraining and structure-constrained attention, so that a model can point at the substructure behind each prediction.</p>
+<br clear="left">
 
-💊 &nbsp;**02 &nbsp;Molecular property prediction**<br>
-Property and toxicity endpoints on MoleculeNet, and activity cliffs on MoleculeACE, where a small
-structural change produces a large change in potency.
+<p><img src="assets/icons/property.svg" width="68" align="left" alt=""><b>02 &nbsp;Molecular property prediction</b><br>
+Property and toxicity endpoints on MoleculeNet, and activity cliffs on MoleculeACE, where a small structural change produces a large change in potency.</p>
+<br clear="left">
 
-🕸️ &nbsp;**03 &nbsp;Drug repurposing**<br>
-Knowledge-graph models rebuilt and benchmarked under one protocol on PrimeKG, registered on the
-national bio-data platform ([KBDI](https://kbdi.re.kr/main/mainVw.do)).
+<p><img src="assets/icons/repurposing.svg" width="68" align="left" alt=""><b>03 &nbsp;Drug repurposing</b><br>
+Knowledge-graph models rebuilt and benchmarked under one protocol on PrimeKG, registered on the national bio-data platform (<a href="https://kbdi.re.kr/main/mainVw.do">KBDI</a>).</p>
+<br clear="left">
 
-🧬 &nbsp;**04 &nbsp;Transcriptomics of aging**<br>
-Cellular senescence and aging-related liver disease, from bulk and single-cell RNA-seq.
+<p><img src="assets/icons/omics.svg" width="68" align="left" alt=""><b>04 &nbsp;Transcriptomics of aging</b><br>
+Cellular senescence and aging-related liver disease, from bulk and single-cell RNA-seq.</p>
+<br clear="left">
 
 ## 📄 Manuscripts and publications
 
-📝 &nbsp;**SJoINT: Substructure-Driven Junction Tree for Interpretable Molecular Property Prediction**<br>
-**Lee M.**, Mo J., Kang M., Lim S.\* &nbsp;·&nbsp; *Under review* &nbsp;·&nbsp; [code](https://github.com/sslim-aidrug/SJoINT)
+**SJoINT: Substructure-Driven Junction Tree for Interpretable Molecular Property Prediction**<br>
+**Lee M.**, Mo J., Kang M., Lim S.\*<br>
+<img src="https://img.shields.io/badge/under_review-C99A12?style=flat-square" alt="under review" align="absmiddle"> <a href="https://github.com/sslim-aidrug/SJoINT"><img src="https://img.shields.io/badge/code-1C2421?style=flat-square&logo=github&logoColor=white" alt="code" align="absmiddle"></a>
 
-📝 &nbsp;**Cross-view structural consensus for interpretable molecular property prediction**<br>
-Mo J., **Lee M.**, Lee S., Lim S.\* &nbsp;·&nbsp; *Under review* &nbsp;·&nbsp; [code](https://github.com/sslim-aidrug/MAGNET)
+**Cross-view structural consensus for interpretable molecular property prediction**<br>
+Mo J., **Lee M.**, Lee S., Lim S.\*<br>
+<img src="https://img.shields.io/badge/under_review-C99A12?style=flat-square" alt="under review" align="absmiddle"> <a href="https://github.com/sslim-aidrug/MAGNET"><img src="https://img.shields.io/badge/code-1C2421?style=flat-square&logo=github&logoColor=white" alt="code" align="absmiddle"></a>
 
-📝 &nbsp;**Lipid remodeling regulates the senescence-associated secretory phenotype**<br>
-Lee G., Byeon S.K., Olaleye O.E., Han Y., **Lee M.**, et al., Jurk D.\* &nbsp;·&nbsp; *Under review* &nbsp;·&nbsp; Mayo Clinic collaboration
+**Lipid remodeling regulates the senescence-associated secretory phenotype**<br>
+Lee G., Byeon S.K., Olaleye O.E., Han Y., **Lee M.**, et al., Jurk D.\*<br>
+<img src="https://img.shields.io/badge/under_review-C99A12?style=flat-square" alt="under review" align="absmiddle"> <img src="https://img.shields.io/badge/Mayo_Clinic_collaboration-215B8A?style=flat-square" alt="Mayo Clinic collaboration" align="absmiddle">
 
-📘 &nbsp;**Structure-Constrained Bidirectional Cross-Attention for Self-Supervised Molecular Representation Learning**<br>
-**Lee M.**, Mo J., Lim S.\* &nbsp;·&nbsp; *Korea Computer Congress (KCC) 2026* &nbsp;·&nbsp; [paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929290)
+**Structure-Constrained Bidirectional Cross-Attention for Self-Supervised Molecular Representation Learning**<br>
+**Lee M.**, Mo J., Lim S.\*<br>
+<img src="https://img.shields.io/badge/KCC_2026-185C40?style=flat-square" alt="KCC 2026" align="absmiddle"> <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929290"><img src="https://img.shields.io/badge/paper-1C2421?style=flat-square&logo=readthedocs&logoColor=white" alt="paper" align="absmiddle"></a>
 
-<sub>📝 under review &nbsp;·&nbsp; 📘 published &nbsp;·&nbsp; \* corresponding author</sub>
+<sub>\* Corresponding author</sub>
 
 ## 🛠️ Tools
 
