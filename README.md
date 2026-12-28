@@ -6,20 +6,19 @@
 <p align="center">
   <a href="https://myungjin00.github.io"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://myungjin00.github.io/assets/MyungjinLee_CV.pdf"><b>CV</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/myungjin00"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:myungjin00.lee@gmail.com"><b>Email</b></a>
 </p>
 
 I build interpretable, graph-based models for molecular property prediction, and analyse omics
 data — so far, transcriptomes of cellular senescence and the aging liver.
 
-🔬 &nbsp;Researcher, **AI Bio Solution Team**, Korea Research Institute of Bioscience and Biotechnology (KRIBB)<br>
+💼 &nbsp;Researcher, **AI Bio Solution Team**, Korea Research Institute of Bioscience and Biotechnology (KRIBB)<br>
 🎓 &nbsp;M.E. in Computer Science and Artificial Intelligence, Dongguk University<br>
 🧭 &nbsp;Next: molecular representations for drug–target interaction and drug-response prediction
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
-## 🧪 Research
+## 💻 Research
 
 <p><img src="assets/icons/representation.svg" width="68" align="left" alt=""><b>01 &nbsp;Molecular representation learning</b><br>
 Multi-view molecular graphs, self-supervised pretraining and structure-constrained attention, so that a model can point at the substructure behind each prediction.</p>
