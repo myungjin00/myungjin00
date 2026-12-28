@@ -10,8 +10,8 @@
   <a href="mailto:myungjin00.lee@gmail.com"><b>Email</b></a>
 </p>
 
-I build interpretable, graph-based models for molecular property prediction, and analyse
-transcriptomes of cellular senescence and the aging liver.
+I build interpretable, graph-based models for molecular property prediction, and analyse omics
+data — so far, transcriptomes of cellular senescence and the aging liver.
 
 🔬 &nbsp;Researcher, **AI Bio Solution Team**, Korea Research Institute of Bioscience and Biotechnology (KRIBB)<br>
 🎓 &nbsp;M.E. in Computer Science and Artificial Intelligence, Dongguk University<br>
@@ -30,11 +30,11 @@ Property and toxicity endpoints on MoleculeNet, and activity cliffs on MoleculeA
 <br clear="left">
 
 <p><img src="assets/icons/repurposing.svg" width="68" align="left" alt=""><b>03 &nbsp;Drug repurposing</b><br>
-Knowledge-graph models rebuilt and benchmarked under one protocol on PrimeKG, registered on the national bio-data platform (<a href="https://kbdi.re.kr/main/mainVw.do">KBDI</a>).</p>
+Biomedical knowledge graphs for drug repurposing, with published knowledge-graph models compared under one protocol on PrimeKG.</p>
 <br clear="left">
 
-<p><img src="assets/icons/omics.svg" width="68" align="left" alt=""><b>04 &nbsp;Transcriptomics of aging</b><br>
-Cellular senescence and aging-related liver disease, from bulk and single-cell RNA-seq.</p>
+<p><img src="assets/icons/omics.svg" width="68" align="left" alt=""><b>04 &nbsp;Omics data analysis</b><br>
+Bulk and single-cell RNA-seq: differential expression, gene-set scoring and integration of public datasets, applied so far to cellular senescence and aging-related liver disease.</p>
 <br clear="left">
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
