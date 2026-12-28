@@ -41,7 +41,7 @@ Cellular senescence and aging-related liver disease, from bulk and single-cell R
 
 ## 📄 Manuscripts and publications
 
-<img src="assets/dot-review.svg" width="14" align="absmiddle" alt=""> &nbsp;**2026 · under review**
+<img src="assets/dot-review.svg" width="14" align="absmiddle" alt=""> &nbsp;**Under review**
 
 **SJoINT: Substructure-Driven Junction Tree for Interpretable Molecular Property Prediction**<br>
 **Lee M.**, Mo J., Kang M., Lim S.\*<br>
@@ -55,7 +55,7 @@ Mo J., **Lee M.**, Lee S., Lim S.\*<br>
 Lee G., Byeon S.K., Olaleye O.E., Han Y., **Lee M.**, et al., Jurk D.\*<br>
 <img src="https://img.shields.io/badge/under_review-C99A12?style=flat-square" alt="under review" align="absmiddle"> <img src="https://img.shields.io/badge/Mayo_Clinic_collaboration-215B8A?style=flat-square" alt="Mayo Clinic collaboration" align="absmiddle">
 
-<img src="assets/dot-published.svg" width="14" align="absmiddle" alt=""> &nbsp;**2026 · published**
+<img src="assets/dot-published.svg" width="14" align="absmiddle" alt=""> &nbsp;**Published · 2026**
 
 **Structure-Constrained Bidirectional Cross-Attention for Self-Supervised Molecular Representation Learning**<br>
 **Lee M.**, Mo J., Lim S.\*<br>
