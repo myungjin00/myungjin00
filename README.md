@@ -41,25 +41,25 @@ Cellular senescence and aging-related liver disease, from bulk and single-cell R
 
 ## 📄 Manuscripts and publications
 
-**● 2026 &nbsp;·&nbsp; under review**
+<img src="assets/dot-review.svg" width="14" align="absmiddle" alt=""> &nbsp;**2026 · under review**
 
-> **SJoINT: Substructure-Driven Junction Tree for Interpretable Molecular Property Prediction**<br>
-> **Lee M.**, Mo J., Kang M., Lim S.\*<br>
-> <img src="https://img.shields.io/badge/under_review-C99A12?style=flat-square" alt="under review" align="absmiddle"> <a href="https://github.com/sslim-aidrug/SJoINT"><img src="https://img.shields.io/badge/code-1C2421?style=flat-square&logo=github&logoColor=white" alt="code" align="absmiddle"></a>
->
-> **Cross-view structural consensus for interpretable molecular property prediction**<br>
-> Mo J., **Lee M.**, Lee S., Lim S.\*<br>
-> <img src="https://img.shields.io/badge/under_review-C99A12?style=flat-square" alt="under review" align="absmiddle"> <a href="https://github.com/sslim-aidrug/MAGNET"><img src="https://img.shields.io/badge/code-1C2421?style=flat-square&logo=github&logoColor=white" alt="code" align="absmiddle"></a>
->
-> **Lipid remodeling regulates the senescence-associated secretory phenotype**<br>
-> Lee G., Byeon S.K., Olaleye O.E., Han Y., **Lee M.**, et al., Jurk D.\*<br>
-> <img src="https://img.shields.io/badge/under_review-C99A12?style=flat-square" alt="under review" align="absmiddle"> <img src="https://img.shields.io/badge/Mayo_Clinic_collaboration-215B8A?style=flat-square" alt="Mayo Clinic collaboration" align="absmiddle">
+**SJoINT: Substructure-Driven Junction Tree for Interpretable Molecular Property Prediction**<br>
+**Lee M.**, Mo J., Kang M., Lim S.\*<br>
+<img src="https://img.shields.io/badge/under_review-C99A12?style=flat-square" alt="under review" align="absmiddle"> <a href="https://github.com/sslim-aidrug/SJoINT"><img src="https://img.shields.io/badge/code-1C2421?style=flat-square&logo=github&logoColor=white" alt="code" align="absmiddle"></a>
 
-**● 2026 &nbsp;·&nbsp; published**
+**Cross-view structural consensus for interpretable molecular property prediction**<br>
+Mo J., **Lee M.**, Lee S., Lim S.\*<br>
+<img src="https://img.shields.io/badge/under_review-C99A12?style=flat-square" alt="under review" align="absmiddle"> <a href="https://github.com/sslim-aidrug/MAGNET"><img src="https://img.shields.io/badge/code-1C2421?style=flat-square&logo=github&logoColor=white" alt="code" align="absmiddle"></a>
 
-> **Structure-Constrained Bidirectional Cross-Attention for Self-Supervised Molecular Representation Learning**<br>
-> **Lee M.**, Mo J., Lim S.\*<br>
-> <img src="https://img.shields.io/badge/KCC_2026-185C40?style=flat-square" alt="KCC 2026" align="absmiddle"> <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929290"><img src="https://img.shields.io/badge/paper-1C2421?style=flat-square&logo=readthedocs&logoColor=white" alt="paper" align="absmiddle"></a>
+**Lipid remodeling regulates the senescence-associated secretory phenotype**<br>
+Lee G., Byeon S.K., Olaleye O.E., Han Y., **Lee M.**, et al., Jurk D.\*<br>
+<img src="https://img.shields.io/badge/under_review-C99A12?style=flat-square" alt="under review" align="absmiddle"> <img src="https://img.shields.io/badge/Mayo_Clinic_collaboration-215B8A?style=flat-square" alt="Mayo Clinic collaboration" align="absmiddle">
+
+<img src="assets/dot-published.svg" width="14" align="absmiddle" alt=""> &nbsp;**2026 · published**
+
+**Structure-Constrained Bidirectional Cross-Attention for Self-Supervised Molecular Representation Learning**<br>
+**Lee M.**, Mo J., Lim S.\*<br>
+<img src="https://img.shields.io/badge/KCC_2026-185C40?style=flat-square" alt="KCC 2026" align="absmiddle"> <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929290"><img src="https://img.shields.io/badge/paper-1C2421?style=flat-square&logo=readthedocs&logoColor=white" alt="paper" align="absmiddle"></a>
 
 <sub>\* Corresponding author</sub>
 
