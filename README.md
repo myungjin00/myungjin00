@@ -4,9 +4,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://myungjin00.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/web-dark.svg"><img src="assets/links/web-light.svg" height="32" alt="Website"></picture></a>
-  <a href="https://myungjin00.github.io/assets/MyungjinLee_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/cv-dark.svg"><img src="assets/links/cv-light.svg" height="32" alt="CV"></picture></a>
-  <a href="mailto:myungjin00.lee@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/mail-dark.svg"><img src="assets/links/mail-light.svg" height="32" alt="Email"></picture></a>
+  <a href="https://myungjin00.github.io"><img src="assets/links/web.svg" height="32" alt="Website"></a>
+  <a href="https://myungjin00.github.io/assets/MyungjinLee_CV.pdf"><img src="assets/links/cv.svg" height="32" alt="CV"></a>
+  <a href="mailto:myungjin00.lee@gmail.com"><img src="assets/links/mail.svg" height="32" alt="Email"></a>
 </p>
 
 I build interpretable, graph-based models for molecular property prediction, and analyse omics
