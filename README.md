@@ -50,13 +50,17 @@ Mo J., **Lee M.**, Lee S., Lim S.\*<br>
 Lee G., Byeon S.K., Olaleye O.E., Han Y., **Lee M.**, et al., Jurk D.\*<br>
 <img src="https://img.shields.io/badge/under_review-C99A12?style=flat-square" alt="under review" align="absmiddle"> <img src="https://img.shields.io/badge/Mayo_Clinic_collaboration-215B8A?style=flat-square" alt="Mayo Clinic collaboration" align="absmiddle">
 
-<img src="assets/dot-published.svg" width="14" align="absmiddle" alt=""> &nbsp;**Published · 2026**
+<img src="assets/dot-published.svg" width="14" align="absmiddle" alt=""> &nbsp;**Published · 2026 · 2025**
 
 **Structure-Constrained Bidirectional Cross-Attention for Self-Supervised Molecular Representation Learning**<br>
 **Lee M.**, Mo J., Lim S.\*<br>
 <img src="https://img.shields.io/badge/KCC_2026-185C40?style=flat-square" alt="KCC 2026" align="absmiddle"> <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929290"><img src="https://img.shields.io/badge/paper-1C2421?style=flat-square&logo=readthedocs&logoColor=white" alt="paper" align="absmiddle"></a>
 
-<sub>\* Corresponding author</sub>
+**Integrating Triple-view Chemical Graph Aggregation with Deep Topological Embedding for ADME Property Prediction**<br>
+Mo J.‡, Lee Y.‡, **Lee M.**, Lim S.\*<br>
+<img src="https://img.shields.io/badge/KCC_2025-185C40?style=flat-square" alt="KCC 2025" align="absmiddle"> <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12318838"><img src="https://img.shields.io/badge/paper-1C2421?style=flat-square&logo=readthedocs&logoColor=white" alt="paper" align="absmiddle"></a>
+
+<sub>\* Corresponding author · ‡ Equal contribution</sub>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
