@@ -45,7 +45,7 @@ Mo J., **Lee M.**, Lee S., Lim S.\*<br>
 Lee G., Byeon S.K., Olaleye O.E., Han Y., **Lee M.**, et al., Jurk D.\*<br>
 <code>under review</code> <code>Mayo Clinic collaboration</code>
 
-**Published · 2026 · 2025**
+**Published**
 
 **Structure-Constrained Bidirectional Cross-Attention for Self-Supervised Molecular Representation Learning**<br>
 **Lee M.**, Mo J., Lim S.\*<br>
