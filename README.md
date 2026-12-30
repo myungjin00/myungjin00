@@ -9,8 +9,8 @@
   <a href="mailto:myungjin00.lee@gmail.com"><img src="assets/links/mail.svg" height="32" alt="Email"></a>
 </p>
 
-I build interpretable, graph-based models for molecular property prediction, and analyse omics
-data — so far, transcriptomes of cellular senescence and the aging liver.
+My work so far: interpretable, graph-based models for molecular property prediction, omics data
+analysis of cellular senescence and aging-related MASLD, and drug repurposing on knowledge graphs.
 
 💼 &nbsp;Researcher, **AI Bio Solution Team**, Korea Research Institute of Bioscience and Biotechnology (KRIBB)<br>
 🎓 &nbsp;M.E. in Computer Science and Artificial Intelligence, Dongguk University
