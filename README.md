@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Myungjin Lee — Researcher, AI Bio Solution Team, KRIBB" width="100%">
+  <img src="assets/banner-light.svg" alt="Myungjin Lee — Researcher, AI-Bio Solution Team, KRIBB" width="100%">
 </picture>
 
 <p align="center">
@@ -13,7 +13,7 @@ I work on AI-based analysis of multi-omics data, prediction of disease prognosis
 response, and biological foundation models. My background is in interpretable graph-based models
 for molecular property prediction and in bulk and single-cell transcriptome analysis.
 
-💼 &nbsp;Researcher, **AI Bio Solution Team**, Korea Research Institute of Bioscience and Biotechnology (KRIBB)<br>
+💼 &nbsp;Researcher, **AI-Bio Solution Team**, Korea Research Institute of Bioscience and Biotechnology (KRIBB)<br>
 🎓 &nbsp;M.E. in Computer Science and Artificial Intelligence, Dongguk University
 
 ## 💻 Research
