@@ -19,7 +19,7 @@
 <clipPath id="cp2"><rect class="mask" style="animation-delay:7.2s" x="64" y="186" width="322" height="34"/></clipPath>
 <clipPath id="cp3"><rect class="mask" style="animation-delay:10.8s" x="64" y="186" width="287" height="34"/></clipPath>
 <clipPath id="c"><rect width="1200" height="280" rx="14"/></clipPath></defs><g clip-path="url(#c)">
-<rect width="1200" height="280" fill="#F5F5EF"/>
+<rect width="1200" height="280" fill="#F6F1EA"/>
 <g class="hx">
 <polygon points="589.4,57.0 560.0,74.0 530.6,57.0 530.6,23.0 560.0,6.0 589.4,23.0" fill="none" stroke="#DDE3D9" stroke-width="1.6"/>
 <polygon points="720.8,242.0 700.0,254.0 679.2,242.0 679.2,218.0 700.0,206.0 720.8,218.0" fill="none" stroke="#DDE3D9" stroke-width="1.6"/>
