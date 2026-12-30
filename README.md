@@ -31,21 +31,21 @@ Biomedical knowledge graphs for drug repurposing, with published knowledge-graph
 
 ## 📄 Manuscripts and publications
 
-**Under review**
+### Under review
 
 **SJoINT: Substructure-Driven Junction Tree for Interpretable Molecular Property Prediction**<br>
 **Lee M.**, Mo J., Kang M., Lim S.\*<br>
-<code>under review</code> <a href="https://github.com/sslim-aidrug/SJoINT"><img src="https://img.shields.io/badge/code-1C2421?style=flat-square&logo=github&logoColor=white" alt="code" align="absmiddle"></a>
+<a href="https://github.com/sslim-aidrug/SJoINT"><img src="https://img.shields.io/badge/code-1C2421?style=flat-square&logo=github&logoColor=white" alt="code" align="absmiddle"></a>
 
 **Cross-view structural consensus for interpretable molecular property prediction**<br>
 Mo J., **Lee M.**, Lee S., Lim S.\*<br>
-<code>under review</code> <a href="https://github.com/sslim-aidrug/MAGNET"><img src="https://img.shields.io/badge/code-1C2421?style=flat-square&logo=github&logoColor=white" alt="code" align="absmiddle"></a>
+<a href="https://github.com/sslim-aidrug/MAGNET"><img src="https://img.shields.io/badge/code-1C2421?style=flat-square&logo=github&logoColor=white" alt="code" align="absmiddle"></a>
 
 **Lipid remodeling regulates the senescence-associated secretory phenotype**<br>
 Lee G., Byeon S.K., Olaleye O.E., Han Y., **Lee M.**, et al., Jurk D.\*<br>
-<code>under review</code> <code>Mayo Clinic collaboration</code>
+<code>Mayo Clinic collaboration</code>
 
-**Published**
+### Published
 
 **Structure-Constrained Bidirectional Cross-Attention for Self-Supervised Molecular Representation Learning**<br>
 **Lee M.**, Mo J., Lim S.\*<br>
