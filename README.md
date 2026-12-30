@@ -9,8 +9,10 @@
   <a href="mailto:myungjin00.lee@gmail.com"><img src="assets/links/mail.svg" height="32" alt="Email"></a>
 </p>
 
-My work so far: interpretable, graph-based models for molecular property prediction, omics data
-analysis of cellular senescence and aging-related MASLD, and drug repurposing on knowledge graphs.
+At PRISM Lab, Dongguk University, I built interpretable graph-based models for molecular property
+prediction and analysed bulk and single-cell transcriptomes. Building on that, I am now a researcher
+in the AI Bio Solution Team at KRIBB, where I work on AI-based analysis of multi-omics data,
+prediction of disease prognosis and treatment response, and biological foundation models.
 
 💼 &nbsp;Researcher, **AI Bio Solution Team**, Korea Research Institute of Bioscience and Biotechnology (KRIBB)<br>
 🎓 &nbsp;M.E. in Computer Science and Artificial Intelligence, Dongguk University
