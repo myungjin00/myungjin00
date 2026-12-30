@@ -15,8 +15,6 @@ data — so far, transcriptomes of cellular senescence and the aging liver.
 💼 &nbsp;Researcher, **AI Bio Solution Team**, Korea Research Institute of Bioscience and Biotechnology (KRIBB)<br>
 🎓 &nbsp;M.E. in Computer Science and Artificial Intelligence, Dongguk University
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
-
 ## 💻 Research
 
 <p><img src="assets/icons/representation.svg" width="68" align="left" alt=""><b>01 &nbsp;Interpretable molecular property prediction</b><br>
@@ -31,11 +29,9 @@ Bulk and single-cell RNA-seq: differential expression, gene-set scoring and inte
 Biomedical knowledge graphs for drug repurposing, with published knowledge-graph models compared under one protocol on PrimeKG.</p>
 <br clear="left">
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
-
 ## 📄 Manuscripts and publications
 
-<img src="assets/dot-review.svg" width="14" align="absmiddle" alt=""> &nbsp;**Under review**
+**Under review**
 
 **SJoINT: Substructure-Driven Junction Tree for Interpretable Molecular Property Prediction**<br>
 **Lee M.**, Mo J., Kang M., Lim S.\*<br>
@@ -49,7 +45,7 @@ Mo J., **Lee M.**, Lee S., Lim S.\*<br>
 Lee G., Byeon S.K., Olaleye O.E., Han Y., **Lee M.**, et al., Jurk D.\*<br>
 <code>under review</code> <code>Mayo Clinic collaboration</code>
 
-<img src="assets/dot-published.svg" width="14" align="absmiddle" alt=""> &nbsp;**Published · 2026 · 2025**
+**Published · 2026 · 2025**
 
 **Structure-Constrained Bidirectional Cross-Attention for Self-Supervised Molecular Representation Learning**<br>
 **Lee M.**, Mo J., Lim S.\*<br>
@@ -61,8 +57,6 @@ Mo J.‡, Lee Y.‡, **Lee M.**, Lim S.\*<br>
 
 <sub>\* Corresponding author · ‡ Equal contribution</sub>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
-
 ## 🛠️ Tools
 
 <p><img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,r,docker,linux,git&perline=7" alt="Python, PyTorch, scikit-learn, R, Docker, Linux, Git" height="40"></p>
@@ -72,6 +66,5 @@ Mo J.‡, Lee Y.‡, **Lee M.**, Lim S.\*<br>
 <br>
 
 <p align="center">
-  <img src="assets/footer.svg" width="180" alt=""><br>
   <sub>Thanks for visiting &nbsp;·&nbsp; <a href="https://myungjin00.github.io">myungjin00.github.io</a></sub>
 </p>
